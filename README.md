@@ -24,5 +24,5 @@ I am currently working with a research group at **TU Delft** on medical vision f
   - `2026 – present` — M.Sc. in Biomedical Engineering (Medical Physics), **TU Delft**
   - `2025 – 2026` — Erasmus+ Exchange, **Lodz University of Technology**
   - `2023 – 2026` — B.Sc. in Biomedical Engineering, **University of Padua**
-- **Tools:** `Python` (`PyTorch`, `NumPy`, `Pandas`, `Matplotlib`, `XGBoost`, `Synthcity`), `MATLAB`, `C/C++` (Arduino), `MicroPython` (`ESP32`), `3D Slicer`, `Git`
+- **Tools:** `Python` (`PyTorch`, `NumPy`, `Pandas`, `Matplotlib`, `XGBoost`, `Synthcity`), `MATLAB`, `C/C++` (Arduino), `MicroPython` (`ESP32`), `3D Slicer`
 - **Languages & Certifications:** Italian (native), English (**IELTS Academic 8.0 — CEFR C1**); *Machine Learning with Python* & *Scientific Computing with Python*; *Ready Teddy Go* Robotics Course
