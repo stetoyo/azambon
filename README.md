@@ -5,11 +5,10 @@ M.Sc. Biomedical Engineering (Medical Physics) at TU Delft
 
 Hi, I'm Alessandro, an Italian biomedical engineering student currently living in the Netherlands for my M.Sc. in Medical Physics at **TU Delft**. Before moving to Delft, I completed my B.Sc. in Biomedical Engineering at the **University of Padua** and spent an Erasmus+ semester at **Lodz University of Technology** in Poland.
 
-I enjoy working on problems where physical signal or image acquisition meets software and machine learning, whether that means debugging noisy ECG traces on an ESP32 on a lab bench, looking into the SNR limits of portable low-field MRI, or trying to model irregular longitudinal clinical datasets.
 
 ### Current Research
 
-I am currently working with a research group at **TU Delft** on medical vision foundation models (`MedSAM`, ViT-B/16) for **2D cardiac MRI segmentation** in PyTorch. Our focus is on mechanistic interpretability and structured dynamic pruning: understanding how attention heads and MLP blocks specialize so large Vision Transformer encoders can be compressed without degrading thin anatomical boundaries such as the left ventricular myocardium. Code and documentation will be published once the study is completed.
+I am currently working with a research group at **TU Delft** on medical vision foundation models (`MedSAM`, ViT-B/16) for **2D cardiac MRI segmentation**. Our focus is on mechanistic interpretability and structured dynamic pruning: understanding how attention heads and MLP blocks specialize so large Vision Transformer encoders can be compressed without degrading thin anatomical boundaries such as the left ventricular myocardium. Code and documentation will be published once the study is completed.
 
 ### Selected Projects
 
